@@ -25,13 +25,13 @@ vec3 nlLighting(
   vec3 light;
 
   if (env.underwater) {
-    torchColor = NL_UNDERWATER_TORCH_COL;
+    torchColor = vec3(1.0, 0.92, 0.80);
   } else if (env.end) {
-    torchColor = NL_END_TORCH_COL;
+    torchColor = vec3(1.0, 0.92, 0.80);
   } else if (env.nether) {
-    torchColor = NL_NETHER_TORCH_COL;
+    torchColor = vec3(1.0, 0.92, 0.80);
   } else {
-    torchColor = NL_OVERWORLD_TORCH_COL;
+    torchColor = vec3(1.0, 0.92, 0.80);
   }
 
   float torchAttenuation = (NL_TORCHLIGHT_INTENSITY*uv1.x)/(0.5-0.45*lit.x);
